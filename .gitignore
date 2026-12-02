@@ -1,0 +1,10 @@
+.env
+coverage/
+dist/
+.panda/
+node_modules/
+*.tsbuildinfo
+.DS_Store
+.idea/
+playwright-report/
+test-results/

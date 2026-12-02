@@ -1,0 +1,28 @@
+@import "../.panda/styles.css";
+
+:root {
+  color-scheme: light;
+}
+
+:root.dark {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--colors-surface-base_alt);
+  color: var(--colors-text-primary);
+}
+
+@media (forced-colors: active) {
+  [role="tab"][aria-selected="true"] {
+    border-bottom-color: Highlight;
+    color: Highlight;
+  }
+}
